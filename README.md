@@ -2,6 +2,8 @@
 
 Computational Oncology · Deep Learning · Biomedical AI
 
+[Google Scholar](https://scholar.google.com/citations?user=CUc53N4AAAAJ&hl=en&authuser=1)
+
 My research focuses on developing machine learning architectures, computational frameworks and accessible software tools for biomedical applications.
 
 ## Research & Engineering Projects
@@ -18,7 +20,7 @@ Machine learning framework investigating whether routinely available somatic mut
 
 Hybrid ensemble learning framework integrating routine-care genomic and clinical data for cancer tissue-of-origin prediction.
 
-**First Author · IEEE AIxSET 2026**
+**First Author · IEEE AIxSET 2026 · Presented & Published in IEEE Proceedings**
 
 [Published Paper](https://conferences.computer.org/aixsetpub26/pdfs/4057-6wgQvTCdRP8PPsntmpckvW/405701a121/405701a121.pdf) | [Technical Details & Code](https://github.com/ThePhoenix10/OmniCUP) | [Launch Tool](https://omnicup.live)
 
@@ -26,7 +28,7 @@ Hybrid ensemble learning framework integrating routine-care genomic and clinical
 
 Multimodal learning architecture integrating whole-slide histopathology images and genomic profiles to capture complementary representations of tumor identity.
 
-**First Author · IEEE ICDM 2026 · Accepted**
+**First Author · IEEE ICDM 2026 · Presented · Forthcoming in IEEE Proceedings**
 
 <!-- Add Google Drive accepted manuscript link here when available and permitted. -->
 [Technical Details & Code](https://github.com/ThePhoenix10/TRACE)
@@ -35,7 +37,7 @@ Multimodal learning architecture integrating whole-slide histopathology images a
 
 Spatial graph neural network incorporating pathology foundation-model embeddings, fixed-radius proximity graphs and Kolmogorov–Arnold graph attention to investigate the contribution of tissue topology to cancer tissue-of-origin prediction.
 
-**First Author · NeurIPS 2026 ASCI Workshop · Accepted**
+**First Author · NeurIPS 2026 ASCI Workshop · *Presented · Forthcoming in PMLR Proceedings**
 
 [OpenReview Paper](https://openreview.net/forum?id=GfwNxsZUbF) | [Technical Details & Code](https://github.com/ThePhoenix10/NEXUS)
 
@@ -43,7 +45,7 @@ Spatial graph neural network incorporating pathology foundation-model embeddings
 
 Multimodal graph learning architecture integrating spatially organized whole-slide histopathology and genomic profiles for cancer tissue-of-origin prediction.
 
-**First Author · AMIA 2027 Amplify · Accepted**
+**First Author · AMIA 2027 Amplify · Accepted for Presentation & Publication · Expected PubMed Indexing**
 
 <!-- Add Google Drive accepted manuscript link here when available and permitted. -->
 [Technical Details & Code](https://github.com/ThePhoenix10/ATLAS)
@@ -61,7 +63,7 @@ Clinical decision-support framework integrating tumor-origin prediction, diagnos
 
 Computer vision and temporal deep learning framework integrating object detection, human pose estimation and temporal convolutional networks for continuous stroke recognition and biomechanics analysis.
 
-**First Author · IEEE BigData 2026 · Best Paper Finalist Award**
+**First Author · IEEE BigData 2026 · Best Paper Finalist Award · Scheduled for Presentation**
 
 <!-- Add Google Drive accepted manuscript link here when available and permitted. -->
 [Technical Details & Code](https://github.com/ThePhoenix10/PongAICoach)
