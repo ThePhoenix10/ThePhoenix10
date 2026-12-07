@@ -2,7 +2,7 @@
 
 Computational Oncology · Deep Learning · Biomedical AI
 
-[Google Scholar](https://scholar.google.com/citations?user=CUc53N4AAAAJ&hl=en&authuser=1)
+## [Google Scholar](https://scholar.google.com/citations?user=CUc53N4AAAAJ&hl=en&authuser=1)
 
 My research focuses on developing machine learning architectures, computational frameworks and accessible software tools for biomedical applications.
 
@@ -37,7 +37,7 @@ Multimodal learning architecture integrating whole-slide histopathology images a
 
 Spatial graph neural network incorporating pathology foundation-model embeddings, fixed-radius proximity graphs and Kolmogorov–Arnold graph attention to investigate the contribution of tissue topology to cancer tissue-of-origin prediction.
 
-**First Author · NeurIPS 2026 ASCI Workshop · *Presented · Forthcoming in PMLR Proceedings**
+**First Author · NeurIPS 2026 ASCI Workshop · Presented · Forthcoming in PMLR Proceedings**
 
 [OpenReview Paper](https://openreview.net/forum?id=GfwNxsZUbF) | [Technical Details & Code](https://github.com/ThePhoenix10/NEXUS)
 
