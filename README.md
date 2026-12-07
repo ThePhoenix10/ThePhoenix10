@@ -30,8 +30,7 @@ Multimodal learning architecture integrating whole-slide histopathology images a
 
 **First Author · IEEE ICDM 2026 · Presented · Forthcoming in IEEE Proceedings**
 
-<!-- Add Google Drive accepted manuscript link here when available and permitted. -->
-[Technical Details & Code](https://github.com/ThePhoenix10/TRACE)
+[Published Paper](https://drive.google.com/file/d/1q8_PtOi_mlQZ-qg5-vqQ4seS7Rwe2Md8/view?usp=drive_link) | [Technical Details & Code](https://github.com/ThePhoenix10/TRACE)
 
 ### NEXUS — Spatially Informed Graph Attention Learning
 
@@ -39,7 +38,7 @@ Spatial graph neural network incorporating pathology foundation-model embeddings
 
 **First Author · NeurIPS 2026 ASCI Workshop · Presented · Forthcoming in PMLR Proceedings**
 
-[OpenReview Paper](https://openreview.net/forum?id=GfwNxsZUbF) | [Technical Details & Code](https://github.com/ThePhoenix10/NEXUS)
+[Published Paper](https://drive.google.com/file/d/1iZNrEyZB6Xr9sIPV7vEi_7Vt-AqhFUNU/view?usp=drive_link) | [Technical Details & Code](https://github.com/ThePhoenix10/NEXUS)
 
 ### ATLAS — Topology-Aware Multimodal Graph Learning
 
@@ -47,8 +46,7 @@ Multimodal graph learning architecture integrating spatially organized whole-sli
 
 **First Author · AMIA 2027 Amplify · Accepted for Presentation & Publication · Expected PubMed Indexing**
 
-<!-- Add Google Drive accepted manuscript link here when available and permitted. -->
-[Technical Details & Code](https://github.com/ThePhoenix10/ATLAS)
+[Published Paper](https://drive.google.com/file/d/11yzk4ipZVeG2rHAExc56Ggd37LPQC01d/view?usp=drive_link) | [Technical Details & Code](https://github.com/ThePhoenix10/ATLAS)
 
 ### CUPNavigator — AI-Driven Clinical Decision Support
 
@@ -65,8 +63,7 @@ Computer vision and temporal deep learning framework integrating object detectio
 
 **First Author · IEEE BigData 2026 · Best Paper Finalist Award · Scheduled for Presentation**
 
-<!-- Add Google Drive accepted manuscript link here when available and permitted. -->
-[Technical Details & Code](https://github.com/ThePhoenix10/PongAICoach)
+[Published Paper](https://drive.google.com/file/d/1caiix2lfLToSzAfwmQac0mt_E1gst3QG/view?usp=drive_link) | [Technical Details & Code](https://github.com/ThePhoenix10/PongAICoach)
 
 ### Geographic Disparities in Cancer Clinical-Trial Accessibility
 
