@@ -38,7 +38,7 @@ Spatial graph neural network incorporating pathology foundation-model embeddings
 
 **First Author · NeurIPS 2026 ASCI Workshop · Presented · Forthcoming in PMLR Proceedings**
 
-[Published Paper](https://drive.google.com/file/d/1iZNrEyZB6Xr9sIPV7vEi_7Vt-AqhFUNU/view?usp=drive_link) | [Technical Details & Code](https://github.com/ThePhoenix10/NEXUS)
+[Published Paper](https://drive.google.com/file/d/1iZNrEyZB6Xr9sIPV7vEi_7Vt-AqhFUNU/view?usp=drive_link) | [Technical Details & Code](https://github.com/ThePhoenix10/NEXUS) | [OpenReview Paper](https://openreview.net/forum?id=GfwNxsZUbF)
 
 ### ATLAS — Topology-Aware Multimodal Graph Learning
 
