@@ -1,47 +1,101 @@
 # Saicharan Vellanki
 
-Biomedical AI researcher, builder, and national-level table tennis athlete.
+Computational Oncology · Deep Learning · Biomedical AI
 
-**Publications**
+My research focuses on developing machine learning architectures, computational frameworks and accessible software tools for biomedical applications.
 
-- **NEXUS: Spatially Informed Graph Attention Learning of Pathology Foundation-Model Embeddings for Cancer Tissue-of-Origin Prediction** — NeurIPS 2026 ASCI Workshop
-- **ATLAS: Topology-Aware Multimodal Learning for Cancer Tissue-of-Origin Prediction** — AMIA 2027 Amplify
-- **TRACE: Multimodal Pathology and Genomics for Cancer Tissue-of-Origin Prediction** — IEEE ICDM 2026
-- **KINESIS: Continuous Table Tennis Biomechanics Analysis Using Temporal Body Pose** — IEEE BigData 2026 · **Best Paper Finalist**
-- **TumorOriginPredictor** — AMIA 2026 Amplify
+## Research & Engineering Projects
 
-**Research**
+### TumorOriginPredictor — Somatic Mutation-Based Tumor Origin Prediction
 
-- Biomedical AI research in computational oncology, multimodal learning, and spatial pathology
-- Researcher @ Fred Hutchinson Cancer Center
-- Developing AI systems for cancer tissue-of-origin prediction using pathology, genomics, and graph neural networks
-- Research interests: spatial oncology, multimodal machine learning, graph neural networks, and clinical AI
+Machine learning framework investigating whether routinely available somatic mutation profiles can reveal cancer tissue of origin across 27 cancer types.
 
-**Building**
+**First Author · AMIA 2026 · PubMed Indexed**
 
-- **CUPNavigator** — AI clinical decision-support system for Cancer of Unknown Primary
-- **NEXUS** — spatial graph attention network for cancer tissue-of-origin prediction
-- **TRACE** — multimodal pathology + genomics cancer classification framework
-- **KINESIS / PongAI Coach** — computer-vision system for table tennis biomechanics analysis
+[Published Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC13274372/) | [Technical Details & Code](https://github.com/ThePhoenix10/TumorOriginPredictor) | [Launch Tool](https://tumor-origin.com)
 
-**Leadership & Impact**
+### OmniCUP — Hybrid Ensemble Learning
 
-- Founder & National President @ **SportsForEquity**
-- 190+ free Parkinson's neuro-wellness table tennis sessions
-- 50+ people with Parkinson's directly served
-- 55 young athletes empowered, including 21 Athlete Leaders
-- 10 locations nationwide and 20+ community partners
-- Advancing Parkinson's wellness through sport, youth leadership, and civic advocacy
+Hybrid ensemble learning framework integrating routine-care genomic and clinical data for cancer tissue-of-origin prediction.
 
-**Engineering**
+**First Author · IEEE AIxSET 2026**
 
-- Python · PyTorch · XGBoost · FastAPI
-- Graph Neural Networks · Computer Vision · Multimodal ML
-- Digital Pathology · Foundation Models · Genomics
-- Built research and deployment pipelines for clinical AI and biomechanics applications
+[Published Paper](https://conferences.computer.org/aixsetpub26/pdfs/4057-6wgQvTCdRP8PPsntmpckvW/405701a121/405701a121.pdf) | [Technical Details & Code](https://github.com/ThePhoenix10/OmniCUP) | [Launch Tool](https://omnicup.live)
 
-**Links**
+### TRACE — Multimodal Deep Learning
 
-[SportsForEquity](https://sportsforequity.live) ·
-[Tumor Origin AI](https://tumor-origin.com) ·
-LinkedIn · OpenReview · Google Scholar
+Multimodal learning architecture integrating whole-slide histopathology images and genomic profiles to capture complementary representations of tumor identity.
+
+**First Author · IEEE ICDM 2026 · Accepted**
+
+<!-- Add Google Drive accepted manuscript link here when available and permitted. -->
+[Technical Details & Code](https://github.com/ThePhoenix10/TRACE)
+
+### NEXUS — Spatially Informed Graph Attention Learning
+
+Spatial graph neural network incorporating pathology foundation-model embeddings, fixed-radius proximity graphs and Kolmogorov–Arnold graph attention to investigate the contribution of tissue topology to cancer tissue-of-origin prediction.
+
+**First Author · NeurIPS 2026 ASCI Workshop · Accepted**
+
+[OpenReview Paper](https://openreview.net/forum?id=GfwNxsZUbF) | [Technical Details & Code](https://github.com/ThePhoenix10/NEXUS)
+
+### ATLAS — Topology-Aware Multimodal Graph Learning
+
+Multimodal graph learning architecture integrating spatially organized whole-slide histopathology and genomic profiles for cancer tissue-of-origin prediction.
+
+**First Author · AMIA 2027 Amplify · Accepted**
+
+<!-- Add Google Drive accepted manuscript link here when available and permitted. -->
+[Technical Details & Code](https://github.com/ThePhoenix10/ATLAS)
+
+### CUPNavigator — AI-Driven Clinical Decision Support
+
+Clinical decision-support framework integrating tumor-origin prediction, diagnostic workup and guideline-based therapy recommendations.
+
+**First Author · Harvard OpenBio SRI — First Place, Original Research Track**
+
+[Published Paper — STEM Fellowship Journal](https://doi.org/10.17975/sfj-2026-005)
+<!-- Add CUPNavigator source-code link here. -->
+
+### KINESIS — Continuous Table Tennis Biomechanics Analysis
+
+Computer vision and temporal deep learning framework integrating object detection, human pose estimation and temporal convolutional networks for continuous stroke recognition and biomechanics analysis.
+
+**First Author · IEEE BigData 2026 · Best Paper Finalist Award**
+
+<!-- Add Google Drive accepted manuscript link here when available and permitted. -->
+[Technical Details & Code](https://github.com/ThePhoenix10/PongAICoach)
+
+### Geographic Disparities in Cancer Clinical-Trial Accessibility
+
+Computational analysis of geographic disparities in access to cancer treatment trials across the United States.
+
+**Co-author · Fred Hutch · ASCO 2026**
+
+[Published Abstract — Journal of Clinical Oncology](https://doi.org/10.1200/JCO.2026.44.16_suppl.1556)
+
+---
+
+## Accessible Research Tools
+
+| Application | Function |
+|---|---|
+| [TumorOriginPredictor](https://tumor-origin.com) | Somatic mutation-based tumor-origin prediction |
+| [OmniCUP](https://omnicup.live) | Ensemble-based tumor-origin prediction |
+| NEXUS | Spatial pathology-based tumor-origin prediction |
+| CUPNavigator | AI-driven clinical decision support |
+| PongAI Coach | Video-based biomechanics analysis and coaching feedback |
+
+<!-- Add verified application URLs for NEXUS, CUPNavigator and PongAI Coach. -->
+
+*Medical AI applications are research prototypes intended for research and educational purposes.*
+
+---
+
+## Technical Expertise
+
+**Programming & Frameworks:** Python, PyTorch, Scikit-learn, XGBoost, FastAPI
+
+**Computational Methods:** Graph Neural Networks, Multimodal Deep Learning, Multiple-Instance Learning, Foundation Models, Ensemble Learning, Computer Vision, Temporal Modeling
+
+**Experimental Methods:** Site-Stratified Cross-Validation, External Validation, Ablation Studies, Spatial-Null Experiments, Hyperparameter Optimization
