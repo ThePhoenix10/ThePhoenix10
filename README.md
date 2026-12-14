@@ -12,7 +12,7 @@ My research focuses on computational oncology, investigating the genomic, morpho
 
 Spatial graph neural network incorporating pathology foundation-model embeddings, fixed-radius proximity graphs and Kolmogorov–Arnold graph attention to investigate the contribution of tissue topology to tumor identity.
 
-[![First-Author NeurIPS ASCI Paper (PMLR Forthcoming)](https://img.shields.io/badge/First--Author%20NeurIPS%20ASCI%20Paper%20%28PMLR%20Forthcoming%29-245b91?style=flat-square)](https://drive.google.com/file/d/1iZNrEyZB6Xr9sIPV7vEi_7Vt-AqhFUNU/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-514878?style=flat-square)](https://github.com/ThePhoenix10/NEXUS) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-21665e?style=flat-square)](https://nexusapplive.com)
+[![First-Author NeurIPS ASCI Paper (Presented; PMLR Forthcoming)](https://img.shields.io/badge/First--Author%20NeurIPS%20ASCI%20Paper%20%28Presented%3B%20PMLR%20Forthcoming%29-245b91?style=flat-square)](https://drive.google.com/file/d/1iZNrEyZB6Xr9sIPV7vEi_7Vt-AqhFUNU/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-514878?style=flat-square)](https://github.com/ThePhoenix10/NEXUS) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-21665e?style=flat-square)](https://nexusapplive.com)
 
 ### TRACE: Multimodal Fusion of Pathology Foundation-Model Embeddings and Genomics for Tumor Origin Prediction
 
@@ -36,7 +36,7 @@ Machine learning framework investigating whether routinely available somatic mut
 
 Hybrid ensemble learning framework investigating tissue-specific genomic and clinical signatures using routine-care data.
 
-[![First-Author IEEE AIxSET 2026 Paper (IEEE Xplore Forthcoming)](https://img.shields.io/badge/First--Author%20IEEE%20AIxSET%202026%20Paper%20%28IEEE%20Xplore%20Forthcoming%29-245b91?style=flat-square)](https://drive.google.com/file/d/14BNCEkjk1_yYEL4S23Is67iFk3f4XxvQ/view?usp=sharing) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-514878?style=flat-square)](https://github.com/ThePhoenix10/OmniCUP) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-21665e?style=flat-square)](https://omnicup.live/)
+[![First-Author IEEE AIxSET 2026 Paper (Presented; IEEE Xplore Forthcoming)](https://img.shields.io/badge/First--Author%20IEEE%20AIxSET%202026%20Paper%20%28Presented%3B%20IEEE%20Xplore%20Forthcoming%29-245b91?style=flat-square)](https://drive.google.com/file/d/14BNCEkjk1_yYEL4S23Is67iFk3f4XxvQ/view?usp=sharing) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-514878?style=flat-square)](https://github.com/ThePhoenix10/OmniCUP) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-21665e?style=flat-square)](https://omnicup.live/)
 
 ### CUPNavigator: A multi-model CDSS for tumor origin prediction, diagnostic planning, and therapy recommendations in cancer of unknown primary
 
@@ -50,7 +50,7 @@ Clinical decision-support framework investigating the integration of molecular t
 
 Computer vision and temporal deep learning framework integrating object detection, human pose estimation and temporal convolutional networks for continuous stroke recognition and biomechanics analysis.
 
-[![Sole-Author IEEE BigData 2026 Paper (IEEE Xplore Forthcoming) | Best Paper Finalist](https://img.shields.io/badge/Sole--Author%20IEEE%20BigData%202026%20Paper%20%28IEEE%20Xplore%20Forthcoming%29%20%7C%20Best%20Paper%20Finalist-245b91?style=flat-square)](https://drive.google.com/file/d/1caiix2lfLToSzAfwmQac0mt_E1gst3QG/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-514878?style=flat-square)](https://github.com/ThePhoenix10/PongAICoach) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-21665e?style=flat-square)](https://pongaicoach.live/)
+[![Sole-Author IEEE BigData 2026 Paper (Accepted; IEEE Xplore Forthcoming) | Best Paper Finalist](https://img.shields.io/badge/Sole--Author%20IEEE%20BigData%202026%20Paper%20%28Accepted%3B%20IEEE%20Xplore%20Forthcoming%29%20%7C%20Best%20Paper%20Finalist-245b91?style=flat-square)](https://drive.google.com/file/d/1caiix2lfLToSzAfwmQac0mt_E1gst3QG/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-514878?style=flat-square)](https://github.com/ThePhoenix10/PongAICoach) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-21665e?style=flat-square)](https://pongaicoach.live/)
 
 ### Geographic distribution of cancer treatment trials and population-level cancer outcomes in the US
 
