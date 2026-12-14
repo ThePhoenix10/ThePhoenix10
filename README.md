@@ -1,8 +1,6 @@
-
-
 Computational Oncology · Deep Learning · Biomedical AI
 
-## [Google Scholar](https://scholar.google.com/citations?user=CUc53N4AAAAJ&hl=en&authuser=1)
+## [Google Scholar](https://scholar.google.com/citations?user=CUc53N4AAAAJ&hl=en&authuser=1) | [GitHub](https://github.com/ThePhoenix10)
 
 My research focuses on developing machine learning architectures, computational frameworks and accessible software tools for biomedical applications.
 
