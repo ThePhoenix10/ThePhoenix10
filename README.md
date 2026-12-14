@@ -1,8 +1,10 @@
+# Saicharan Vellanki
+
 Computational Oncology · Deep Learning · Biomedical AI
 
-## [Google Scholar](https://scholar.google.com/citations?user=CUc53N4AAAAJ&hl=en&authuser=1) | [GitHub](https://github.com/ThePhoenix10)
+## [Google Scholar](https://scholar.google.com/citations?user=CUc53N4AAAAJ&hl=en&authuser=1)
 
-My research focuses on developing machine learning architectures, computational frameworks and accessible software tools for biomedical applications.
+My research focuses on computational oncology, investigating the genomic, morphological, and spatial characteristics of tumors through the integration of cancer genomics and digital pathology. I develop machine learning architectures leveraging pathology foundation models, spatial graph learning, and multimodal deep learning to advance the biological understanding and clinical management of cancer of unknown primary (CUP).
 
 ## Research & Engineering Projects
 
