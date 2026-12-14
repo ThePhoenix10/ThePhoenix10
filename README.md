@@ -6,7 +6,7 @@ Computational Oncology · Deep Learning · Biomedical Computation
 
 My research focuses on computational oncology, investigating the genomic, morphological, and spatial characteristics of tumors through the integration of cancer genomics and digital pathology. I develop machine learning architectures leveraging pathology foundation models, spatial graph learning, and multimodal deep learning to advance the biological understanding and clinical management of cancer of unknown primary (CUP).
 
-## Research & Engineering Projects
+## Computational Oncology
 
 ### NEXUS — Spatially Informed Graph Attention Learning
 
@@ -43,6 +43,8 @@ Hybrid ensemble learning framework integrating routine-care genomic and clinical
 Clinical decision-support framework integrating tumor-origin prediction, diagnostic workup and guideline-based therapy recommendations.
 
 [![First-Author STEM Fellowship Journal Paper | Harvard OpenBio SRI First Place](https://img.shields.io/badge/First--Author%20STEM%20Fellowship%20Journal%20Paper%20%7C%20Harvard%20OpenBio%20SRI%20First%20Place-245b91?style=flat-square)](https://doi.org/10.17975/sfj-2026-005) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://cup-navigator.live/)
+
+## Applied AI & Public Health Research
 
 ### KINESIS — Continuous Table Tennis Biomechanics Analysis
 
