@@ -42,7 +42,7 @@ Hybrid ensemble learning framework investigating tissue-specific genomic and cli
 
 Clinical decision-support framework investigating the integration of molecular tumor characterization, diagnostic workup and guideline-based therapy recommendations.
 
-[![First-Author STEM Fellowship Journal Paper | Harvard OpenBio SRI First Place](https://img.shields.io/badge/First--Author%20STEM%20Fellowship%20Journal%20Paper%20%7C%20Harvard%20OpenBio%20SRI%20First%20Place-245b91?style=flat-square)](https://doi.org/10.17975/sfj-2026-005) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-21665e?style=flat-square)](https://cup-navigator.live/)
+[![First-Author STEM Fellowship Journal Paper | Harvard OpenBio SRI First Place](https://img.shields.io/badge/First--Author%20STEM%20Fellowship%20Journal%20Paper%20%7C%20Harvard%20OpenBio%20SRI%20First%20Place-245b91?style=flat-square)](https://doi.org/10.17975/sfj-2026-005) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-514878?style=flat-square)](https://github.com/ThePhoenix10/CUPNavigatorV3) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-21665e?style=flat-square)](https://cup-navigator.live/)
 
 ## Applied AI & Public Health Research
 
