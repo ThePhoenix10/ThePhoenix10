@@ -10,7 +10,7 @@ My research focuses on computational oncology, investigating the genomic, morpho
 
 ### NEXUS — Spatially Informed Graph Attention Learning
 
-Spatial graph neural network incorporating pathology foundation-model embeddings, fixed-radius proximity graphs and Kolmogorov–Arnold graph attention to investigate the contribution of tissue topology to cancer tissue-of-origin prediction.
+Spatial graph neural network incorporating pathology foundation-model embeddings, fixed-radius proximity graphs and Kolmogorov–Arnold graph attention to investigate the contribution of tissue topology to tumor identity.
 
 [![NeurIPS ASCI](https://img.shields.io/badge/NeurIPS%20ASCI-245b91?style=flat-square)](https://asci.artificialintelligencepathology.org/) [![First-Author NeurIPS ASCI Paper (PMLR Forthcoming)](https://img.shields.io/badge/First--Author%20NeurIPS%20ASCI%20Paper%20%28PMLR%20Forthcoming%29-245b91?style=flat-square)](https://drive.google.com/file/d/1iZNrEyZB6Xr9sIPV7vEi_7Vt-AqhFUNU/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/NEXUS) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://nexusapplive.com)
 
@@ -22,11 +22,11 @@ Multimodal learning architecture integrating whole-slide histopathology images a
 
 ### ATLAS — Topology-Aware Multimodal Graph Learning
 
-Multimodal graph learning architecture integrating spatially organized whole-slide histopathology and genomic profiles for cancer tissue-of-origin prediction.
+Multimodal graph learning architecture integrating spatially organized whole-slide histopathology and genomic profiles to investigate tissue-specific characteristics of tumors.
 
 [![First-Author AMIA 2027 Paper (Accepted; PubMed Indexing Expected)](https://img.shields.io/badge/First--Author%20AMIA%202027%20Paper%20%28Accepted%3B%20PubMed%20Indexing%20Expected%29-245b91?style=flat-square)](https://drive.google.com/file/d/11yzk4ipZVeG2rHAExc56Ggd37LPQC01d/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/ATLAS)
 
-### TumorOriginPredictor — Somatic Mutation-Based Tumor Origin Prediction
+### TumorOriginPredictor — Genomic Characterization of Tumor Identity
 
 Machine learning framework investigating whether routinely available somatic mutation profiles can reveal cancer tissue of origin across 27 cancer types.
 
@@ -34,13 +34,13 @@ Machine learning framework investigating whether routinely available somatic mut
 
 ### OmniCUP — Hybrid Ensemble Learning
 
-Hybrid ensemble learning framework integrating routine-care genomic and clinical data for cancer tissue-of-origin prediction.
+Hybrid ensemble learning framework investigating tissue-specific genomic and clinical signatures using routine-care data.
 
 [![First-Author IEEE AIxSET 2026 Paper (Forthcoming)](https://img.shields.io/badge/First--Author%20IEEE%20AIxSET%202026%20Paper%20%28Forthcoming%29-245b91?style=flat-square)](https://drive.google.com/file/d/14BNCEkjk1_yYEL4S23Is67iFk3f4XxvQ/view?usp=sharing) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/OmniCUP) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://omnicup.live/)
 
 ### CUPNavigator — AI-Driven Clinical Decision Support
 
-Clinical decision-support framework integrating tumor-origin prediction, diagnostic workup and guideline-based therapy recommendations.
+Clinical decision-support framework investigating the integration of molecular tumor characterization, diagnostic workup and guideline-based therapy recommendations.
 
 [![First-Author STEM Fellowship Journal Paper | Harvard OpenBio SRI First Place](https://img.shields.io/badge/First--Author%20STEM%20Fellowship%20Journal%20Paper%20%7C%20Harvard%20OpenBio%20SRI%20First%20Place-245b91?style=flat-square)](https://doi.org/10.17975/sfj-2026-005) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://cup-navigator.live/)
 
@@ -64,9 +64,9 @@ Computational analysis of geographic disparities in access to cancer treatment t
 
 | Application | Function |
 |---|---|
-| [TumorOriginPredictor](https://tumor-origin.com) | Somatic mutation-based tumor-origin prediction |
-| [OmniCUP](https://omnicup.live/) | Ensemble-based tumor-origin prediction |
-| [NEXUS](https://nexusapplive.com) | Spatial pathology-based tumor-origin prediction |
+| [TumorOriginPredictor](https://tumor-origin.com) | Somatic mutation-based characterization of tumor identity |
+| [OmniCUP](https://omnicup.live/) | Ensemble-based analysis of tissue-specific genomic signatures |
+| [NEXUS](https://nexusapplive.com) | Spatial analysis of tissue architecture and tumor identity |
 | [CUPNavigator](https://cup-navigator.live/) | AI-driven clinical decision support |
 | [PongAI Coach](https://pongaicoach.live/) | Video-based biomechanics analysis and coaching feedback |
 
