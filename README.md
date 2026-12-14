@@ -12,49 +12,49 @@ My research focuses on computational oncology, investigating the genomic, morpho
 
 Spatial graph neural network incorporating pathology foundation-model embeddings, fixed-radius proximity graphs and Kolmogorov–Arnold graph attention to investigate the contribution of tissue topology to cancer tissue-of-origin prediction.
 
-**First Author** · **NeurIPS ASCI** · **PMLR forthcoming** · [![Research Paper](https://img.shields.io/badge/Research%20Paper-245b91?style=flat-square)](https://drive.google.com/file/d/1iZNrEyZB6Xr9sIPV7vEi_7Vt-AqhFUNU/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/NEXUS) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://nexusapplive.com)
+[![NeurIPS ASCI](https://img.shields.io/badge/NeurIPS%20ASCI-245b91?style=flat-square)](https://asci.artificialintelligencepathology.org/) [![First-Author PMLR Paper (Forthcoming)](https://img.shields.io/badge/First--Author%20PMLR%20Paper%20%28Forthcoming%29-245b91?style=flat-square)](https://drive.google.com/file/d/1iZNrEyZB6Xr9sIPV7vEi_7Vt-AqhFUNU/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/NEXUS) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://nexusapplive.com)
 
 ### TRACE — Multimodal Deep Learning
 
 Multimodal learning architecture integrating whole-slide histopathology images and genomic profiles to capture complementary representations of tumor identity.
 
-**First Author** · **IEEE ICDM** · **IEEE Xplore forthcoming** · [![Research Paper](https://img.shields.io/badge/Research%20Paper-245b91?style=flat-square)](https://drive.google.com/file/d/1q8_PtOi_mlQZ-qg5-vqQ4seS7Rwe2Md8/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/TRACE)
+**IEEE ICDM** [![First-Author IEEE Paper (Forthcoming)](https://img.shields.io/badge/First--Author%20IEEE%20Paper%20%28Forthcoming%29-245b91?style=flat-square)](https://drive.google.com/file/d/1q8_PtOi_mlQZ-qg5-vqQ4seS7Rwe2Md8/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/TRACE)
 
 ### ATLAS — Topology-Aware Multimodal Graph Learning
 
 Multimodal graph learning architecture integrating spatially organized whole-slide histopathology and genomic profiles for cancer tissue-of-origin prediction.
 
-**First Author** · **AMIA 2027** · **PubMed indexing expected** · [![Research Paper](https://img.shields.io/badge/Research%20Paper-245b91?style=flat-square)](https://drive.google.com/file/d/11yzk4ipZVeG2rHAExc56Ggd37LPQC01d/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/ATLAS)
+**AMIA 2027** [![First-Author Accepted Manuscript (PubMed Indexing Expected)](https://img.shields.io/badge/First--Author%20Accepted%20Manuscript%20%28PubMed%20Indexing%20Expected%29-245b91?style=flat-square)](https://drive.google.com/file/d/11yzk4ipZVeG2rHAExc56Ggd37LPQC01d/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/ATLAS)
 
 ### TumorOriginPredictor — Somatic Mutation-Based Tumor Origin Prediction
 
 Machine learning framework investigating whether routinely available somatic mutation profiles can reveal cancer tissue of origin across 27 cancer types.
 
-**First Author** · **AMIA 2026** · **PubMed** · [![Published Paper](https://img.shields.io/badge/Published%20Paper-245b91?style=flat-square)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13274372/) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/TumorOriginPredictor) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://tumor-origin.com)
+**AMIA 2026** [![First-Author PubMed-Indexed Paper](https://img.shields.io/badge/First--Author%20PubMed--Indexed%20Paper-245b91?style=flat-square)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13274372/) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/TumorOriginPredictor) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://tumor-origin.com)
 
 ### OmniCUP — Hybrid Ensemble Learning
 
 Hybrid ensemble learning framework integrating routine-care genomic and clinical data for cancer tissue-of-origin prediction.
 
-**First Author** · **IEEE AIxSET** · **IEEE Proceedings** · **Published** · [![Published Paper](https://img.shields.io/badge/Published%20Paper-245b91?style=flat-square)](https://conferences.computer.org/aixsetpub26/pdfs/4057-6wgQvTCdRP8PPsntmpckvW/405701a121/405701a121.pdf) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/OmniCUP) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://omnicup.live/)
+**IEEE AIxSET** [![First-Author IEEE Paper](https://img.shields.io/badge/First--Author%20IEEE%20Paper-245b91?style=flat-square)](https://conferences.computer.org/aixsetpub26/pdfs/4057-6wgQvTCdRP8PPsntmpckvW/405701a121/405701a121.pdf) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/OmniCUP) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://omnicup.live/)
 
 ### CUPNavigator — AI-Driven Clinical Decision Support
 
 Clinical decision-support framework integrating tumor-origin prediction, diagnostic workup and guideline-based therapy recommendations.
 
-**First Author** · **Harvard OpenBio SRI** · **STEM Fellowship Journal** · **First Place, Original Research Track** · [![Published Paper — STEM Fellowship Journal](https://img.shields.io/badge/Published%20Paper%20%E2%80%94%20STEM%20Fellowship%20Journal-245b91?style=flat-square)](https://doi.org/10.17975/sfj-2026-005) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://cup-navigator.live/)
+**Harvard OpenBio SRI** · **First Place, Original Research Track** [![First-Author STEM Fellowship Journal Paper](https://img.shields.io/badge/First--Author%20STEM%20Fellowship%20Journal%20Paper-245b91?style=flat-square)](https://doi.org/10.17975/sfj-2026-005) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://cup-navigator.live/)
 
 ### KINESIS — Continuous Table Tennis Biomechanics Analysis
 
 Computer vision and temporal deep learning framework integrating object detection, human pose estimation and temporal convolutional networks for continuous stroke recognition and biomechanics analysis.
 
-**Sole Author** · **IEEE BigData** · **Best Paper Finalist** · [![Research Paper](https://img.shields.io/badge/Research%20Paper-245b91?style=flat-square)](https://drive.google.com/file/d/1caiix2lfLToSzAfwmQac0mt_E1gst3QG/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/PongAICoach) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://pongaicoach.live/)
+**IEEE BigData** · **Best Paper Finalist** [![Sole-Author IEEE Paper (Forthcoming)](https://img.shields.io/badge/Sole--Author%20IEEE%20Paper%20%28Forthcoming%29-245b91?style=flat-square)](https://drive.google.com/file/d/1caiix2lfLToSzAfwmQac0mt_E1gst3QG/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/PongAICoach) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://pongaicoach.live/)
 
 ### Geographic Disparities in Cancer Clinical-Trial Accessibility
 
 Computational analysis of geographic disparities in access to cancer treatment trials across the United States.
 
-**Co-author** · **Fred Hutch / ASCO** · **Journal of Clinical Oncology** · [![Published Abstract — Journal of Clinical Oncology](https://img.shields.io/badge/Published%20Abstract%20%E2%80%94%20Journal%20of%20Clinical%20Oncology-245b91?style=flat-square)](https://doi.org/10.1200/JCO.2026.44.16_suppl.1556)
+**Fred Hutch / ASCO** [![Co-Authored JCO Abstract](https://img.shields.io/badge/Co--Authored%20JCO%20Abstract-245b91?style=flat-square)](https://doi.org/10.1200/JCO.2026.44.16_suppl.1556)
 
 ---
 
