@@ -1,6 +1,6 @@
 # Saicharan Vellanki
 
-Computational Oncology · Deep Learning · Biomedical Computation
+Computational Oncology · Deep Learning
 
 ## [Google Scholar](https://scholar.google.com/citations?user=CUc53N4AAAAJ&hl=en&authuser=1)
 
