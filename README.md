@@ -36,19 +36,19 @@ Machine learning framework investigating whether routinely available somatic mut
 
 Hybrid ensemble learning framework integrating routine-care genomic and clinical data for cancer tissue-of-origin prediction.
 
-[![First-Author IEEE AIxSET 2026 Paper](https://img.shields.io/badge/First--Author%20IEEE%20AIxSET%202026%20Paper-245b91?style=flat-square)](https://conferences.computer.org/aixsetpub26/pdfs/4057-6wgQvTCdRP8PPsntmpckvW/405701a121/405701a121.pdf) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/OmniCUP) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://omnicup.live/)
+[![First-Author IEEE AIxSET 2026 Paper (Forthcoming)](https://img.shields.io/badge/First--Author%20IEEE%20AIxSET%202026%20Paper%20%28Forthcoming%29-245b91?style=flat-square)](https://drive.google.com/file/d/14BNCEkjk1_yYEL4S23Is67iFk3f4XxvQ/view?usp=sharing) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/OmniCUP) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://omnicup.live/)
 
 ### CUPNavigator — AI-Driven Clinical Decision Support
 
 Clinical decision-support framework integrating tumor-origin prediction, diagnostic workup and guideline-based therapy recommendations.
 
-**Harvard OpenBio SRI** · **First Place, Original Research Track** [![First-Author STEM Fellowship Journal Paper](https://img.shields.io/badge/First--Author%20STEM%20Fellowship%20Journal%20Paper-245b91?style=flat-square)](https://doi.org/10.17975/sfj-2026-005) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://cup-navigator.live/)
+[![First-Author STEM Fellowship Journal Paper | Harvard OpenBio SRI First Place](https://img.shields.io/badge/First--Author%20STEM%20Fellowship%20Journal%20Paper%20%7C%20Harvard%20OpenBio%20SRI%20First%20Place-245b91?style=flat-square)](https://doi.org/10.17975/sfj-2026-005) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://cup-navigator.live/)
 
 ### KINESIS — Continuous Table Tennis Biomechanics Analysis
 
 Computer vision and temporal deep learning framework integrating object detection, human pose estimation and temporal convolutional networks for continuous stroke recognition and biomechanics analysis.
 
-**Best Paper Finalist** [![Sole-Author IEEE BigData 2026 Paper (Forthcoming)](https://img.shields.io/badge/Sole--Author%20IEEE%20BigData%202026%20Paper%20%28Forthcoming%29-245b91?style=flat-square)](https://drive.google.com/file/d/1caiix2lfLToSzAfwmQac0mt_E1gst3QG/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/PongAICoach) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://pongaicoach.live/)
+[![Sole-Author IEEE BigData 2026 Paper (Forthcoming) | Best Paper Finalist](https://img.shields.io/badge/Sole--Author%20IEEE%20BigData%202026%20Paper%20%28Forthcoming%29%20%7C%20Best%20Paper%20Finalist-245b91?style=flat-square)](https://drive.google.com/file/d/1caiix2lfLToSzAfwmQac0mt_E1gst3QG/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-245b91?style=flat-square)](https://github.com/ThePhoenix10/PongAICoach) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-245b91?style=flat-square)](https://pongaicoach.live/)
 
 ### Geographic Disparities in Cancer Clinical-Trial Accessibility
 
