@@ -12,7 +12,7 @@ My research focuses on computational oncology, investigating the genomic, morpho
 
 Spatial graph neural network incorporating pathology foundation-model embeddings, fixed-radius proximity graphs and Kolmogorov–Arnold graph attention to investigate the contribution of tissue topology to tumor identity.
 
-[![NeurIPS ASCI](https://img.shields.io/badge/NeurIPS%20ASCI-475569?style=flat-square)](https://asci.artificialintelligencepathology.org/) [![First-Author NeurIPS ASCI Paper (PMLR Forthcoming)](https://img.shields.io/badge/First--Author%20NeurIPS%20ASCI%20Paper%20%28PMLR%20Forthcoming%29-245b91?style=flat-square)](https://drive.google.com/file/d/1iZNrEyZB6Xr9sIPV7vEi_7Vt-AqhFUNU/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-514878?style=flat-square)](https://github.com/ThePhoenix10/NEXUS) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-21665e?style=flat-square)](https://nexusapplive.com)
+[![First-Author NeurIPS ASCI Paper (PMLR Forthcoming)](https://img.shields.io/badge/First--Author%20NeurIPS%20ASCI%20Paper%20%28PMLR%20Forthcoming%29-245b91?style=flat-square)](https://drive.google.com/file/d/1iZNrEyZB6Xr9sIPV7vEi_7Vt-AqhFUNU/view?usp=drive_link) [![Technical Details & Code](https://img.shields.io/badge/Technical%20Details%20%26%20Code-514878?style=flat-square)](https://github.com/ThePhoenix10/NEXUS) [![Accessible Research Tool](https://img.shields.io/badge/Accessible%20Research%20Tool-21665e?style=flat-square)](https://nexusapplive.com)
 
 ### TRACE: Multimodal Fusion of Pathology Foundation-Model Embeddings and Genomics for Tumor Origin Prediction
 
